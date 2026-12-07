@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "notes": "Eerste versie van Kastanjefabriek Vulcan",
+  "pub_date": "2026-12-07T21:17:41.020Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.0/Kastanjefabriek-Vulcan_0.1.0_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSU5GSmNnRzUybTJSNHZHZ3FSeXRPbjJwOHNaaTM1ZE40NEk2R1BxYUNJOTlyUEt5VTZ2RWxkcDdmV0djdGVLS28zOHFlUVU5MFh3dHlzYi9rd3YydWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc3OTAxCWZpbGU6S2FzdGFuamVmYWJyaWVrIFZ1bGNhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKVk9UYjJ0VEp5V0lsZnFkZHRHUUFoais5RklVN1huUENtUHpzd2RsNG9UOGZqUUxqTXNOYS8vUFhET012K1FuZGYvK21udjV4VTkyR3I2dzFuNEZuQVE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.0/Kastanjefabriek-Vulcan_0.1.0_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSU5GSmNnRzUybTJSNHZHZ3FSeXRPbjJwOHNaaTM1ZE40NEk2R1BxYUNJOTlyUEt5VTZ2RWxkcDdmV0djdGVLS28zOHFlUVU5MFh3dHlzYi9rd3YydWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc3OTAxCWZpbGU6S2FzdGFuamVmYWJyaWVrIFZ1bGNhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKVk9UYjJ0VEp5V0lsZnFkZHRHUUFoais5RklVN1huUENtUHpzd2RsNG9UOGZqUUxqTXNOYS8vUFhET012K1FuZGYvK21udjV4VTkyR3I2dzFuNEZuQVE9PQo="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.0/Kastanjefabriek-Vulcan_0.1.0_windows-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUUyLzRINmR5eXhTTXNJUkdpSnhoZGFYKzAyd0kzbVpEODFvek9FMDNPbE0rVUpwNDhVRHVScE9GUFp2L29IUG9hYkVaSW1lcUtTcGdCR2ZZVDdjdXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc4MTcxCWZpbGU6S2FzdGFuamVmYWJyaWVrIFZ1bGNhbl8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKcERhSlJBd2s3THd3TC9vbTdGN3BKbTcwcFdhMXFueUQ4TytNaFRhV0JWUGlwOGNwdTlaQnpONkE0OTl4dzI5RTQvQ2ZkSlFvUU5nNVRiQ2xjcGZQQ3c9PQo="
+    }
+  }
+}
