@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "notes": "Eerste versie van PDFDJ: lezen, invullen, aanpassen en ondertekenen",
+  "pub_date": "2026-12-07T21:19:30.797Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.0/PDFDJ_0.1.0_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUZ5L3o5M1hsczc5SU1OenBjNG1PVDdHV21qUis1WG14emhwWnB4dzRUaE1ITnhpSHdPN1ZFTkdhQmM5dTY1Ry9vR2J0M0dSNzVUK1NWL0tKMFVTa2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc3ODg0CWZpbGU6UERGREouYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wCjJqbThCb2FDTTVySldlSzh5WDkzTVgvOHU1QUJTa0FMZHFYUWhVcjdmSllMMFRBUWRaVzZ5dkFiYm82T1lISDRETXVIdGlWU283VldHSFVtTnorbURRPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.0/PDFDJ_0.1.0_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUZ5L3o5M1hsczc5SU1OenBjNG1PVDdHV21qUis1WG14emhwWnB4dzRUaE1ITnhpSHdPN1ZFTkdhQmM5dTY1Ry9vR2J0M0dSNzVUK1NWL0tKMFVTa2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc3ODg0CWZpbGU6UERGREouYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wCjJqbThCb2FDTTVySldlSzh5WDkzTVgvOHU1QUJTa0FMZHFYUWhVcjdmSllMMFRBUWRaVzZ5dkFiYm82T1lISDRETXVIdGlWU283VldHSFVtTnorbURRPT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.0/PDFDJ_0.1.0_windows-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUppZk40bGYwSUFoamFQOHczS0RVVXZ6WVh6aTFacGJXWDFoZitzZXBPaS9JcGRiMXplUFR1czdPcTRUa2MycXM3KzhrdkpuTTRoQ1c3cFpQd0ZDOXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc4MjY0CWZpbGU6UERGREpfMC4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4wCldwS3JkWCtQc1RaRVQrbVdjZGRYUGorb0Jmc3dsM1VLR2FxQ1ZoVldzNXpmRWJYY0VKRGtiRk9tN1ZGcUM1a1E4eXdvMGhZRFJ3V3BUSnBjZnBKckN3PT0K"
+    }
+  }
+}
