@@ -1,19 +1,19 @@
 {
-  "version": "0.1.3",
-  "notes": "Selecteren en bewerken in één gereedschap (dubbelklik op tekst om te wijzigen); velden zonder vlak over de inhoud; nettere werkbalkjes bij tekstvak en markering; tekstwijzigveld binnen de pagina.",
-  "pub_date": "2026-12-08T14:06:54.222Z",
+  "version": "0.1.4",
+  "notes": "Tekenen werkt weer na wegwitten en zwartlakken. Zwartlakken haalt de tekst nu echt uit het bestand; notities en velden blijven werken. Invullijnen (____) worden invulbaar, in de opmaak van de zin, met keuze voor kleur en grootte. Nettere notities, prullenbak en knoppen.",
+  "pub_date": "2026-12-08T17:07:08.768Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.3/PDFDJ_0.1.3_mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUNkcWQvL016aENZYzhPMTZsdTFadFNPb1ZpSXFWTFBnQktjNmQ3VUd5VnE0a3Y3ZkVTZEZDK29GTkhMTFdQcnc4V0dvT2hncGV0eVFoSmd2Q1orTUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4MjQzCWZpbGU6UERGREouYXBwLnRhci5negl2ZXJzaW9uOjAuMS4zCkRDSjd2RisrSEk0NnFMRXo5TW42c29TdVNYajhmNkpwVXJBR1RLZks2NVF3S0ZBWkt2bTNBK09PczRKdUJmQnZMYVZRMVMreGhUSUlmT1pLajU5V0FRPT0K"
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.4/PDFDJ_0.1.4_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUVzT3RKWEtPOVNSbnQxQ3BDMkxpRW5ZaGxxWUl5Z0p1Z1lwMDBNakRSaFd4ZUN4Zm1VaG1JQlJpQzMycGQvQlA5K0R1UUY5aTN1aFJaSktPQ2VObFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ5MDg0CWZpbGU6UERGREouYXBwLnRhci5negl2ZXJzaW9uOjAuMS40CnVCS2FvZlZYWTFwY21BL3ZlQmZOaEJiRURuazBvVXBFSkFxSUgzc3E4c1FCTEU4WTVDQkQ0TklJNkIwMU45QnlJcXh3bzZndUpaZnBVNnp1RzhETkRRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.3/PDFDJ_0.1.3_mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUNkcWQvL016aENZYzhPMTZsdTFadFNPb1ZpSXFWTFBnQktjNmQ3VUd5VnE0a3Y3ZkVTZEZDK29GTkhMTFdQcnc4V0dvT2hncGV0eVFoSmd2Q1orTUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4MjQzCWZpbGU6UERGREouYXBwLnRhci5negl2ZXJzaW9uOjAuMS4zCkRDSjd2RisrSEk0NnFMRXo5TW42c29TdVNYajhmNkpwVXJBR1RLZks2NVF3S0ZBWkt2bTNBK09PczRKdUJmQnZMYVZRMVMreGhUSUlmT1pLajU5V0FRPT0K"
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.4/PDFDJ_0.1.4_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUVzT3RKWEtPOVNSbnQxQ3BDMkxpRW5ZaGxxWUl5Z0p1Z1lwMDBNakRSaFd4ZUN4Zm1VaG1JQlJpQzMycGQvQlA5K0R1UUY5aTN1aFJaSktPQ2VObFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ5MDg0CWZpbGU6UERGREouYXBwLnRhci5negl2ZXJzaW9uOjAuMS40CnVCS2FvZlZYWTFwY21BL3ZlQmZOaEJiRURuazBvVXBFSkFxSUgzc3E4c1FCTEU4WTVDQkQ0TklJNkIwMU45QnlJcXh3bzZndUpaZnBVNnp1RzhETkRRPT0K"
     },
     "windows-x86_64": {
-      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.3/PDFDJ_0.1.3_windows-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUg1WElnbEZhUEw4cjRGdlRaRStQT3pibllBeGs4QzBDMUVWNVc0Sm95cStodGdOQzA3Z3Y0WVJhN0JGdU4zQWRyM0FHMTZoZFRzb1ZsaHpsV3gxMUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4NjYwCWZpbGU6UERGREpfMC4xLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zCmYyMGZZMFRvK2dhOU55KzZKbTRnczBlZm1MTlpqM0l0QVV3cXc1M0VTQll0VDAyTGxJbHNlZVVZYmxhM1Y1eTNlMk5LRS9ybEpqTEx2aXpYRkRaVEJnPT0K"
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.4/PDFDJ_0.1.4_windows-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSU9ROEFoelJ5SXFPV2t3d0JOWkxsK0NYRDJKbE5qMFNkOWE4UjI5QVVQdFREVEh4UHh0dFl3WU4wT3Z3SWp6Zk1xalZrSS9xRldqTmZBSkFabVptZUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ5NTEyCWZpbGU6UERGREpfMC4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40CjlCMUVnL3dUZzd3Y1V1OUJVOEo2UG85ZEt1LzV1cmVSYkd2UWRIYWw1L0FZNGt0bWk0dXJ3WTI2djduMGpxQXVEVFBwUWZxS1E2NmNUR0NUbVVWV0J3PT0K"
     }
   }
 }
