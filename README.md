@@ -8,12 +8,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.1/Kastanjefabriek-Vulcan_0.1.1_mac.dmg"><img src="beeld/download-mac.png" alt="Download voor Mac" width="265"></a>
+  <a href="https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.2/Kastanjefabriek-Vulcan_0.1.2_mac.dmg"><img src="beeld/download-mac.png" alt="Download voor Mac" width="265"></a>
   &nbsp;
-  <a href="https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.1/Kastanjefabriek-Vulcan_0.1.1_windows-setup.exe"><img src="beeld/download-windows.png" alt="Download voor Windows" width="309"></a>
+  <a href="https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.2/Kastanjefabriek-Vulcan_0.1.2_windows-setup.exe"><img src="beeld/download-windows.png" alt="Download voor Windows" width="309"></a>
 </p>
 
-<p align="center"><sub>Versie 0.1.1 &nbsp;·&nbsp; Mac met Apple-chip of Intel &nbsp;·&nbsp; Windows 10 en 11</sub></p>
+<p align="center"><sub>Versie 0.1.2 &nbsp;·&nbsp; Mac met Apple-chip of Intel &nbsp;·&nbsp; Windows 10 en 11</sub></p>
 
 <br>
 
@@ -22,7 +22,7 @@
 <table>
 <tr>
 <td width="88"><img src="beeld/vulcan.png" width="72" alt=""></td>
-<td><strong>Kastanjefabriek Vulcan</strong>&nbsp;&nbsp;<sub>0.1.1</sub><br>Installeert, opent en werkt de onderdelen bij. Draait stil in de menubalk of het systeemvak.</td>
+<td><strong>Kastanjefabriek Vulcan</strong>&nbsp;&nbsp;<sub>0.1.2</sub><br>Installeert, opent en werkt de onderdelen bij. Draait stil in de menubalk of het systeemvak.</td>
 </tr>
 <tr>
 <td width="88"><img src="beeld/pdfdj.png" width="72" alt=""></td>
