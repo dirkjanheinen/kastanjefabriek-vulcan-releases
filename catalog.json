@@ -7,15 +7,15 @@
       "monogram": "Pdf",
       "bundleId": "nl.kastanjefabriek.pdfdj",
       "binary": "pdfdj",
-      "version": "0.1.1",
-      "notes": "Vergrendelde formulieren ontgrendelen; velden en tekstwijzigen weer precies op de pagina; veldkleur in huisstijl; geen vraagtekens meer bij opnieuw wijzigen.",
+      "version": "0.1.2",
+      "notes": "Nieuw gereedschap Bewerken: afbeeldingen, handtekeningen, velden en notities verplaatsen, draaien en verwijderen. Ongedaan maken stap voor stap. Tekenen en afbeeldingen plaatsen hersteld.",
       "mac": {
-        "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.1/PDFDJ_0.1.1_mac.app.tar.gz",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUxwUEdjUks3MDJmS0g5ZTk5UXowZ2VCOEhTeUYyYUV4dlUyQ09NYWlqby9ubVQ4OU9yL1BhVnJsVXY2NlN2a0JyOUFEWlpUNU1XTG0yVlkrd3ZZNlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMxNDAxCWZpbGU6UERGREouYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xCmFvaDN5ZUlzVGw5cG96K3lqaGlTVndMYVNYSXdPZWpYTnp0Um9VUnUrTXNJdzhydUtrbkpSWnUwL3dNLzFvRzIvSlErbUFYRTN0Q290em5rRDdHdkJnPT0K"
+        "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.2/PDFDJ_0.1.2_mac.app.tar.gz",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSU54Y2xna0lMZGVyUjE1UlgzRzZMN0NvS09KVDFiTHRSdEJjKzFwWU5kakhONXl1UVJnQ1NhRGl1K1p0RGdJVk4vcytnSkhLUE9YekZ6dmFYOTdpOFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM2MjU2CWZpbGU6UERGREouYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yCm42d01LRE5ETmVra1poWXJDUXlHbDVSWjczSjNhazcvL0VwQnErbHptUlQrNE1kWWgyTTM2c2gxWFBuNjFJazFyblpsM3BYWjFTUFJ4V0JvMXl0ZEJRPT0K"
       },
       "windows": {
-        "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.1/PDFDJ_0.1.1_windows-setup.exe",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUM2Nno2clpvQmkyTTlVL3B4NDFpbnFwdWF0ZXJhSlhWcHJKT2dYR3Q1RWE4VERxbEllL2JHa2FIUjBBSUxUQlNoQTEzcTNYNkR3cXFtSDhqS3QvZ3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMxNTY4CWZpbGU6UERGREpfMC4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xCkk2UWtiN0kxK0x2YTcrVDE4NWloa0lqRXhPeUxwRGMxTGthSTAvbWUxYURBYnpuWk9UMi9XenNVVVl3WFoweXlaVTc0YnBlWTdDdHNBMVZCZmpRR0J3PT0K"
+        "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/pdfdj-v0.1.2/PDFDJ_0.1.2_windows-setup.exe",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUVDWXFPVUlSaW8zN2IzSjdMYS9DT2QvOE5rWDMxWHhYYThqVlN6aXl5VW53RjlWaFJuUmZKTHowY0RZZmhTY0NXc2lvZTdVLyt3U3ZUanZzVlRSZWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM2NjcwCWZpbGU6UERGREpfMC4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yCjArWE1RZ0NJa1laY2FSV1Jab2xrUHNsM1czdU14OUZJSnVBbHc2TWpPV0ZCMlRvS0N2S29yZUxGS3J2MWRSNVhPU29Uemp4bGhnUUJEWXJiVVVXd0J3PT0K"
       }
     }
   ]
