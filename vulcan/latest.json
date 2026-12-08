@@ -1,19 +1,19 @@
 {
-  "version": "0.1.1",
-  "notes": "Stop in het Dock en ⌘Q sturen Vulcan naar de menubalk; afsluiten via het menubalkmenu.",
-  "pub_date": "2026-12-08T11:57:43.372Z",
+  "version": "0.1.2",
+  "notes": "Na een update van Vulcan zelf: melding 'staat klaar' met knop Herstart nu. Zoek naar updates kijkt ook naar Vulcan.",
+  "pub_date": "2026-12-08T13:18:28.894Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.1/Kastanjefabriek-Vulcan_0.1.1_mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSU8xK0g2ZzJ5UFBSRXJKMW1tcDkyMmVOd01haVFVRWdUQzRvblRKS0w5TzQ0ajBIQ2xibFB4TnFCVmNEVEFIQTVNaE9PVUdmbHQzYzBCdFVnUmlsdlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwNDcwCWZpbGU6S2FzdGFuamVmYWJyaWVrIFZ1bGNhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKa1NNYU92T2pJR2c5R2NhcG9TWHhON3hqc3BJNXZ0YnF1WE1jMXIyRHM3dWFML01NU051N2FmakgvSW1jdUI2TVgwZjdQaS9uYk5HdTFwR2V1c21mQVE9PQo="
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.2/Kastanjefabriek-Vulcan_0.1.2_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUYxdndsWnU5MVd2ajgvZ3M0U0JMNWxCRzNHR0JvQ3IzQ2xvZUsvYldjQVQ4ZElkcjJrTHdXekNKck4vQ2dlUklqS0h4WDBxU1V5NjVyejJ6SEVqVEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM1MzAyCWZpbGU6S2FzdGFuamVmYWJyaWVrIFZ1bGNhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKTkJZNmFUQmhhYjlOYWx5ZE5ETjJ4VUdSMERGWW9FQkNTZUNsZHZUVWNwcXZIeXFVekVrd1dSV0tGeFBQSnpsYzdQb1k1Q0c0UU5OOENMb0N4d3RWQkE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.1/Kastanjefabriek-Vulcan_0.1.1_mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSU8xK0g2ZzJ5UFBSRXJKMW1tcDkyMmVOd01haVFVRWdUQzRvblRKS0w5TzQ0ajBIQ2xibFB4TnFCVmNEVEFIQTVNaE9PVUdmbHQzYzBCdFVnUmlsdlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwNDcwCWZpbGU6S2FzdGFuamVmYWJyaWVrIFZ1bGNhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKa1NNYU92T2pJR2c5R2NhcG9TWHhON3hqc3BJNXZ0YnF1WE1jMXIyRHM3dWFML01NU051N2FmakgvSW1jdUI2TVgwZjdQaS9uYk5HdTFwR2V1c21mQVE9PQo="
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.2/Kastanjefabriek-Vulcan_0.1.2_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUYxdndsWnU5MVd2ajgvZ3M0U0JMNWxCRzNHR0JvQ3IzQ2xvZUsvYldjQVQ4ZElkcjJrTHdXekNKck4vQ2dlUklqS0h4WDBxU1V5NjVyejJ6SEVqVEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM1MzAyCWZpbGU6S2FzdGFuamVmYWJyaWVrIFZ1bGNhbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKTkJZNmFUQmhhYjlOYWx5ZE5ETjJ4VUdSMERGWW9FQkNTZUNsZHZUVWNwcXZIeXFVekVrd1dSV0tGeFBQSnpsYzdQb1k1Q0c0UU5OOENMb0N4d3RWQkE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.1/Kastanjefabriek-Vulcan_0.1.1_windows-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUZqUCsyZjNYSTdiVUVHcXhmQmNOaE5kZ3lCWG43WVhXVklYQmRiOVlKcjdMRU5RV0lrS1F1cWpsSTE0cnZkRC84RzJMME82ckdGYlQxZjdvTW1UV3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwOTYyCWZpbGU6S2FzdGFuamVmYWJyaWVrIFZ1bGNhbl8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKdVZTRTNvQkJPQ2JDN2ZvcWNrOTZQb05Fa3R0NnRCMWdmaFNTVWd2TUVWMU41a21wYnpBZ3g0ZVlSWlYzeWNjSC9PbG00TUxEQ24vWmN1V2oyd1M5REE9PQo="
+      "url": "https://github.com/dirkjanheinen/kastanjefabriek-vulcan-releases/releases/download/vulcan-v0.1.2/Kastanjefabriek-Vulcan_0.1.2_windows-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbUVlUHZvYkEvSUtZWGRSeUJkT09Jck8rZUlaNnhGNU9WYW1mS2ROSWQxR01xbytvRk5Cc3BzWHNkSk5iL1d4alh5cmZ1QTl3VHpZRDJra1JvK2h2NFJQZFZqNWtTekFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM1ODAzCWZpbGU6S2FzdGFuamVmYWJyaWVrIFZ1bGNhbl8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKeFRYVlp0c05sSllWbmZobEdZcklMWjFHajBoODlsckRLR21HeXFnK2RWTE5kTXRaNDZyVHZFR2U1eHhyVkY5cnA3bFJTZkJNWlZNM0xGd3AzR0ZxQ1E9PQo="
     }
   }
 }
