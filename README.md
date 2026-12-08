@@ -26,7 +26,7 @@
 </tr>
 <tr>
 <td width="88"><img src="beeld/pdfdj.png" width="72" alt=""></td>
-<td><strong>PDFDJ</strong>&nbsp;&nbsp;<sub>0.1.1</sub><br>Lezen, invullen, aanpassen en ondertekenen van PDF's. Opent binnen een seconde. In te stellen als standaard-app voor PDF's.<br><sub>Installeert u vanuit Vulcan.</sub></td>
+<td><strong>PDFDJ</strong>&nbsp;&nbsp;<sub>0.1.2</sub><br>Lezen, invullen, aanpassen en ondertekenen van PDF's. Opent binnen een seconde. In te stellen als standaard-app voor PDF's.<br><sub>Installeert u vanuit Vulcan.</sub></td>
 </tr>
 </table>
 
